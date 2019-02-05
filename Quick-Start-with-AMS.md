@@ -1,6 +1,6 @@
 To setup ULEAD MN ASAP:
 
-0. get your masternode privkey based on masternode setup guide and proceed with steps below
+0. Get your masternode privkey based on masternode setup guide and proceed with steps below
 1. - `git clone "https://github.com/cryi/AMS.git" ulead-mn && cd ulead-mn && chmod +x ./ams`
 <br>or
    - `wget https://github.com/cryi/AMS/archive/master.zip && unzip -o master.zip && mv ./AMS-master ulead-mn && cd ulead-mn && chmod +x ./ams`
