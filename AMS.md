@@ -1,0 +1,1 @@
+[AUTONOMOUS MASTERNODE SYSTEM](https://github.com/cryi/AMS) is script designed fully automate masternode deployment and management. For information about check out [AMS wiki](https://github.com/cryi/AMS/wiki).
